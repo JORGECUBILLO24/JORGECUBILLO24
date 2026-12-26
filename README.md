@@ -25,15 +25,14 @@ De noche construyo APIs con Java y Spring Boot, apps Android con Kotlin y webs c
 
 <br>
 
-<h3>🦇 El caso principal: SaasGym</h3>
+<h3>🦇 Mis casos</h3>
 
-<a href="https://github.com/JORGECUBILLO24/SaasGym"><img src="https://raw.githubusercontent.com/JORGECUBILLO24/SaasGym/main/docs/capturas/readme/portada-fija.webp" width="720" alt="Portada de SaasGym: «El peso lo carga el sistema. Tú atiendes a tu gente.»" /></a>
+<a href="https://github.com/JORGECUBILLO24/SaasGym" title="SaasGym: sistema para administrar gimnasios, con web, app Android y API"><img src="assets/caso-saasgym.svg" width="136" alt="SaasGym: sistema para administrar gimnasios, con web, app Android y API" /></a>
+<a href="https://github.com/JORGECUBILLO24/Calculadora_Mathpro" title="MathPro: calculadora de análisis numérico, álgebra lineal, lógica y derivadas animadas"><img src="assets/caso-mathpro.svg" width="136" alt="MathPro: calculadora de análisis numérico, álgebra lineal, lógica y derivadas animadas" /></a>
+<a href="https://github.com/JORGECUBILLO24/AutoCare" title="AutoCare: app para llevar el historial de mantenimiento de un vehículo"><img src="assets/caso-autocare.svg" width="136" alt="AutoCare: app para llevar el historial de mantenimiento de un vehículo" /></a>
+<a href="https://github.com/JORGECUBILLO24/Inventario-acad-mico" title="Inventario académico: app para registrar equipos y sus préstamos"><img src="assets/caso-inventario.svg" width="136" alt="Inventario académico: app para registrar equipos y sus préstamos" /></a>
 
-Un sistema para administrar gimnasios: web para el dueño y la recepción,
-app Android para socios y entrenadores, y una API que las une.<br>
-Lo construyo en equipo con <a href="https://github.com/THEGABOALE">@THEGABOALE</a> y <a href="https://github.com/jcsalamanca-uam">@jcsalamanca-uam</a>.
-
-<b><a href="https://github.com/JORGECUBILLO24/SaasGym">Ver el proyecto</a></b>
+<sub>Cada señal abre un proyecto. SaasGym, MathPro y AutoCare los hice en equipo.</sub>
 
 <br>
 
@@ -64,23 +63,6 @@ Lo construyo en equipo con <a href="https://github.com/THEGABOALE">@THEGABOALE</
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL y MySQL" /><br><img src="https://skillicons.dev/icons?i=supabase" alt="Supabase" />&nbsp; <img src="assets/oracle.svg" width="48" alt="Oracle" /></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=idea,androidstudio,vscode,visualstudio,github,docker&perline=3" alt="IntelliJ IDEA, Android Studio, VS Code, Visual Studio, GitHub y Docker" /></td>
-  </tr>
-</table>
-
-<h3 align="center">🗂️ Otros casos</h3>
-
-<table align="center">
-  <tr>
-    <td><b><a href="https://github.com/JORGECUBILLO24/Calculadora_Mathpro">MathPro</a></b></td>
-    <td>Calculadora de análisis numérico, álgebra lineal, lógica y derivadas animadas. En equipo.<br><sub>Python, PyQt6</sub></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/JORGECUBILLO24/AutoCare">AutoCare</a></b></td>
-    <td>App para llevar el historial de mantenimiento de un vehículo. En equipo.<br><sub>Kotlin, Jetpack Compose</sub></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/JORGECUBILLO24/Inventario-acad-mico">Inventario académico</a></b></td>
-    <td>App para registrar equipos y sus préstamos.<br><sub>Kotlin, Jetpack Compose, Room</sub></td>
   </tr>
 </table>
 
