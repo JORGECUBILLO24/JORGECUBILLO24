@@ -18,12 +18,7 @@
       <img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=30&pause=5000&color=D00000&center=true&vCenter=true&width=500&lines=I+AM+VENGEANCE...;I+AM+THE+NIGHT...;I+AM+BATMAN" alt="I am vengeance. I am the night. I am Batman." />
     </picture>
   </a>
-</p>
 
-De día estudio Ingeniería en Sistemas en la Universidad Americana (UAM), en Nicaragua.<br>
-De noche construyo APIs con Java y Spring Boot, apps Android con Kotlin y webs con React.
-
-<br>
 
 <h3>🦇 Mis casos</h3>
 
